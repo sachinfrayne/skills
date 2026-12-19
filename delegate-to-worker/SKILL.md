@@ -74,7 +74,8 @@ quicker to run than to describe can stay here, unless the user has asked for eve
      findings" or "the usual way".
 4. **Below the block**, in a line or two, tell the user: what it does, anything you left out and why, and anything
    still waiting on them. If several prompts touch the same files, say which order to run them in.
-5. **Do not run the steps yourself** afterwards. When the report comes back, check its evidence (the PR, the diff, the
+5. **Do not run the steps yourself** afterwards. The worker reports back with the report-to-reasoning skill.
+   When the report comes back, check its evidence (the PR, the diff, the
    output) before you tell the user it is done.
 
 When the user asks for "one paste", merge every task into one block as Task 1, Task 2, with the shared rules once at
@@ -87,3 +88,4 @@ If you are the worker AI and you were given a prompt written this way:
 - If anything is unclear, fails, or does not match an Expect line: stop. Tell the user what you saw and ask them to
   ask the reasoning AI. Do not guess and do not try another approach.
 - Report exactly what the Report line asks for, with evidence (output lines, links), not a summary of your intent.
+  Use the report-to-reasoning skill for the report.
